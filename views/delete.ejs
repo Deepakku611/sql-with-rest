@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete data</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h2>Here you can delete the data of <%=user.id%></h2>
+    <form method="post" action="/user/<%=user.id%>?_method=DELETE">
+        <input type="email" name="email" placeholder="confirm email">
+        <input type="password" name="password" placeholder="confirm password">
+        <button>Delete</button>
+    </form>
+</body>
+</html>

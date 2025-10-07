@@ -1,0 +1,42 @@
+h2{
+    color: green;
+    text-align: center;
+}
+table,tr,th,td
+{
+    border:2px solid black;
+    text-align: center;
+}
+table
+{
+    margin: 0 auto; 
+}
+form
+{
+     margin: 0 auto; 
+}
+a
+{
+    display: block;
+  width: 100px;
+  margin: 0 auto;
+  text-align: center;
+}
+button
+{
+  display: block;
+  margin: 0 auto;
+  margin-top: 10px;
+}  
+form
+{
+  
+    display: block;
+  width: 300px;
+  margin: 0 auto;
+ 
+}
+input
+{
+  margin-top: 20px;
+}
